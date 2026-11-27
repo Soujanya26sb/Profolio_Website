@@ -53,9 +53,6 @@ export default function Footer() {
               <a href="mailto:sbsoujanyasbsb@gmail.com" style={{ background: '#333', padding: '0.75rem', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', width: '48px', height: '48px' }}>
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.035l-9.517 7.713-9.518-7.713zm5.694 7.188l3.824 3.099 3.83-3.104 5.612 6.817h-18.779l5.513-6.812zm9.208-1.264l4.616-3.741v9.348l-4.616-5.607z"/></svg>
               </a>
-              <a href="#" style={{ background: '#333', padding: '0.75rem', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', width: '48px', height: '48px' }}>
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm1 16.947v1.053h-1v-.998c-1.035-.018-2.106-.265-3-.727l.455-1.644c.956.371 2.229.765 3.225.54 1.149-.26 1.385-1.442.114-2.011-.931-.434-3.778-.805-3.778-3.243 0-1.363 1.039-2.583 2.984-2.85v-1.067h1v1.018c.724.019 1.536.145 2.442.42l-.362 1.647c-.768-.27-1.617-.515-2.442-.465-1.489.087-1.62 1.376-.581 1.916 1.711.804 3.964 1.401 3.964 3.548 0 1.487-1.134 2.645-3.021 2.863z"/></svg>
-              </a>
             </div>
           </div>
 

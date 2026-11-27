@@ -13,7 +13,9 @@ export default function Certificates() {
     '/cet11.png',
     '/cet12.png',
     '/cet13.png',
-    '/cet14.jpg'
+    '/cet14.jpg',
+    '/cet15.png',
+    '/cet16.png'
   ]
 
   return (
